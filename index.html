@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>20h17: teste aberto</title>
+<meta name="description" content="De dia, investigue a noite que você esqueceu. À noite, entre no ARKA. Participe dos testes do jogo 20h17.">
+<meta name="author" content="Guilherme Ribeiro dos Santos">
+<meta property="og:title" content="20h17: teste aberto">
+<meta property="og:description" content="Dois mundos. Um acidente. Ninguém conta tudo.">
+<meta property="og:image" content="midia/arte-horizontal.jpg">
+<link rel="icon" href="midia/icone.png">
+<style>
+@font-face{font-family:Anton;src:url(fontes/Anton-Regular.ttf);font-display:swap}
+@font-face{font-family:Lilita;src:url(fontes/LilitaOne-Regular.ttf);font-display:swap}
+@font-face{font-family:Zilla;src:url(fontes/ZillaSlab-Regular.ttf);font-display:swap}
+@font-face{font-family:Zilla;font-weight:600;src:url(fontes/ZillaSlab-SemiBold.ttf);font-display:swap}
+:root{--noite:#1c0a34;--roxo:#3a1862;--creme:#fff4d8;--amarelo:#ffcc2e;--menta:#60f0be;--rosa:#ff4f8b}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--noite);color:var(--creme);font:400 1.2rem/1.55 Zilla,Georgia,serif}
+img,video{display:block;max-width:100%}
+section,footer{padding:clamp(3rem,8vw,6rem) max(5vw,calc((100vw - 1120px)/2))}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.1;text-transform:uppercase;text-wrap:balance}
+h1{font-size:clamp(2rem,5vw,3.6rem)}
+h2{font-size:clamp(1.8rem,4vw,3rem);margin-bottom:1rem}
+p{max-width:62ch}p+p{margin-top:.8rem}
+a{color:var(--menta)}
+.arte img{width:100%}
+.chamada{background:var(--amarelo);color:var(--noite);padding-block:2.2rem;display:flex;flex-wrap:wrap;gap:1.5rem 3rem;align-items:center;justify-content:space-between}
+.botoes{display:flex;flex-wrap:wrap;gap:.9rem}
+.b{display:inline-block;font:400 1.25rem/1 Anton,Impact,sans-serif;letter-spacing:.03em;padding:1rem 1.5rem;border:3px solid var(--noite);background:var(--noite);color:var(--creme);text-decoration:none;cursor:pointer;box-shadow:5px 5px 0 #0006}
+.b:hover{transform:translate(-2px,-2px)}.b:active{transform:translate(3px,3px);box-shadow:none}
+.b.menta{background:var(--menta);color:var(--noite)}
+.b[aria-disabled]{opacity:.6;pointer-events:none;box-shadow:none}
+:focus-visible{outline:3px solid var(--rosa);outline-offset:3px}
+video{width:100%;aspect-ratio:16/9;background:#000;border:4px solid var(--creme)}
+.mundos{padding:0;display:grid;grid-template-columns:1fr 1fr}
+.mundos>div{padding:clamp(2.5rem,6vw,5rem) clamp(1.5rem,5vw,4rem)}
+.real{background:var(--creme);color:var(--noite)}
+.arka{background:var(--roxo)}.arka h2{font-family:Lilita,sans-serif;color:var(--menta)}
+.fotos{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.5rem}
+.fotos img{width:100%;border:3px solid var(--creme)}
+.fotos a:first-child{grid-column:1/-1}
+.apoio .botoes{margin-top:1.4rem}
+.passos{margin:1.2rem 0 1.8rem;padding-left:1.3rem}.passos li{margin:.5rem 0;max-width:62ch}
+.apoio{background:var(--rosa);color:var(--noite)}
+
+.pix{margin:1.4rem 0;display:flex;flex-wrap:wrap;gap:.9rem;align-items:center}
+.pix[hidden]{display:none}
+.pix code{font-size:1.05rem;background:var(--creme);padding:.9rem 1rem;overflow-wrap:anywhere}
+footer{background:#10051f;font-size:1.05rem}footer h2{font-size:1.8rem}
+.dir{margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid #ffffff30}
+@media(max-width:760px){.mundos,.fotos{grid-template-columns:1fr}.arte img{max-height:88vh;object-fit:cover;object-position:top}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.b:hover,.b:active{transform:none}}
+</style>
+</head>
+<body>
+<header class="arte"><picture><source media="(max-width:760px)" srcset="midia/arte-vertical.jpg"><img src="midia/arte-horizontal.jpg" alt="20h17. Dois mundos. Um acidente. Ninguém conta tudo. Davi na cidade à noite e, do outro lado, com espada e criaturas no ARKA."></picture></header>
+<main>
+<section class="chamada"><h1>O teste está aberto</h1><div class="botoes"><a class="b" href="#testar">Quero testar</a><a class="b menta" href="#video">Ver o trailer</a></div></section>
+<section id="video"><h2>Trailer</h2><video controls preload="none" poster="midia/capa.jpg" src="midia/trailer.mp4"></video></section>
+<section class="mundos">
+<div class="real"><h2>De dia, a cidade</h2><p>Um acidente levou a memória do Davi. Ele não reconhece rostos e anda com uma prótese na perna. Você fotografa, conversa, junta pistas e cruza a cidade de patinete para descobrir o que aconteceu naquela noite.</p></div>
+<div class="arka"><h2>À noite, o ARKA</h2><p>No computador do quarto existe um MMORPG inteiro: zonas, chefes, forja, montarias e a Bolinha, uma parceira com 10 formas. O problema é que o jogo lembra de coisas que o Davi nunca contou a ele.</p></div>
+</section>
+<section id="imagens"><h2>Imagens do jogo</h2><p>Tudo capturado na versão 3.2, a mesma que está em teste. São 7 capítulos e 107 missões principais.</p><div class="fotos"><a href="midia/noite.jpg"><img src="midia/noite.jpg" width="1280" height="720" style="height:auto" loading="lazy" alt="Davi de patinete na avenida à noite, com o chão molhado refletindo as luzes"></a><a href="midia/dia.jpg"><img src="midia/dia.jpg" width="1280" height="720" style="height:auto" loading="lazy" alt="Davi de patinete passando pelas casas coloridas de dia"></a><a href="midia/equipe.jpg"><img src="midia/equipe.jpg" width="1280" height="720" style="height:auto" loading="lazy" alt="Davi e os ajudantes andando pelo Deserto de Cookies"></a><a href="midia/luta.jpg"><img src="midia/luta.jpg" width="1280" height="720" style="height:auto" loading="lazy" alt="Luta contra vários Ferrugitos nos campos do ARKA"></a><a href="midia/chefe.jpg"><img src="midia/chefe.jpg" width="1280" height="720" style="height:auto" loading="lazy" alt="Batalha contra o chefe Snapzilla na caverna de cristais"></a><a href="midia/merge.jpg"><img src="midia/merge.jpg" width="1280" height="720" style="height:auto" loading="lazy" alt="Davi ao lado de uma criatura do Merge na neve"></a><a href="midia/ajudantes.jpg"><img src="midia/ajudantes.jpg" width="1280" height="720" style="height:auto" loading="lazy" alt="Janela de ajudantes do ARKA, com a equipe e o modelo 3D"></a></div></section>
+<section id="testar" class="chamada" style="display:block"><h2>Entre no grupo de teste</h2>
+<ol class="passos"><li>Entre no grupo abaixo. O arquivo do jogo é enviado por lá.</li><li>Extraia a pasta inteira do ZIP e abra <b>20h17.exe</b>. É só para Windows 64 bits, com placa de vídeo compatível com Vulkan.</li><li>Achou erro? Mande no grupo um print, o nome da missão e o que você estava fazendo.</li></ol>
+<div class="botoes"><a class="b" data-link="whatsapp">Grupo no WhatsApp</a><a class="b menta" data-link="discord">Servidor no Discord</a></div></section>
+<section id="apoie" class="apoio"><h2>Apoie meu trabalho</h2><p>O 20h17 é um projeto independente. Se você gostou, qualquer valor ajuda a continuar o desenvolvimento. A doação é voluntária e não é preciso doar para testar.</p>
+<div class="pix" id="pix" hidden><code id="chave"></code><button class="b" id="copiar" type="button">Copiar chave Pix</button></div>
+<div class="botoes"><a class="b" data-link="doacao">Fazer uma doação</a></div></section>
+</main>
+<footer><h2>Créditos</h2><p>Criado por <b>Guilherme Ribeiro dos Santos</b> junto com o <b>Claude</b>, a IA da Anthropic.</p>
+<p>Também usa materiais de terceiros: MakeHuman e modelos de amostra do VRoid (CC0), animações derivadas de mocap.cs.cmu.edu e fontes sob a SIL Open Font License. A lista completa está nos créditos dentro do jogo.</p>
+<div class="dir"><p><b>© 2026 Guilherme Ribeiro dos Santos. Todos os direitos reservados.</b></p><p>A versão de teste é só para uso pessoal. É proibido copiar, redistribuir, vender, modificar ou apresentar o jogo, a história, a arte ou este site como seus. Gravar vídeos e fazer lives está liberado, com o nome do jogo e do autor. Veja a <a href="LICENSE">licença</a>.</p></div></footer>
+<script src="config.js"></script>
+<script>
+for (const a of document.querySelectorAll('[data-link]')) {
+  const u = CONFIG[a.dataset.link];
+  if (/^https:\/\//.test(u)) { a.href = u; a.target = '_blank'; a.rel = 'noopener'; }
+  else if (a.dataset.link === 'discord' || a.dataset.link === 'doacao' && CONFIG.pix) a.hidden = true, a.style.display = 'none';
+  else { a.setAttribute('aria-disabled', 'true'); a.textContent += ' (em breve)'; }
+}
+if (CONFIG.pix) {
+  document.getElementById('pix').hidden = false;
+  document.getElementById('chave').textContent = CONFIG.pix;
+  document.getElementById('copiar').onclick = async e => {
+    try { await navigator.clipboard.writeText(CONFIG.pix); e.target.textContent = 'Copiada!'; }
+    catch { getSelection().selectAllChildren(document.getElementById('chave')); e.target.textContent = 'Selecionada: copie'; }
+  };
+}
+</script>
+</body>
+</html>
